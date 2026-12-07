@@ -1,0 +1,4 @@
+SNP,Gen,Locus_SGD,Cromosoma,Posicion,Beta,Error_estandar,Frecuencia_alelica_af,P_Wald,FDR,Bonferroni_significativo,FDR_significativo,Funcion_anotada,Nota
+rs69704,IRA2,YOL081W,Cromosoma XV,176350,0.09921811,0.01848594,0.055,1.003267e-07,0.0083139733023,True,True,Ras GTPase-activating protein,Alelos codificados como 1/2; no se ha determinado el cambio de nucleotido ni el efecto proteico.
+rs50544,GAA1,YLR088W,Cromosoma XII,316731,0.06438512,0.01303906,0.068,9.314505e-07,0.033398610201000004,False,True,Subunidad de GPI-anchor transamidase,Alelos codificados como 1/2; no se ha determinado el cambio de nucleotido ni el efecto proteico.
+rs2043,TOD6,YBL054W,Cromosoma II,118205,-0.110807,0.0226811,0.06,1.209087e-06,0.033398610201000004,False,True,Factor de transcripción; complejo Rpd3L,Alelos codificados como 1/2; no se ha determinado el cambio de nucleotido ni el efecto proteico.

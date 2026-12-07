@@ -1,0 +1,72 @@
+# Datos de secuenciación y genotipos (no publicar en el repositorio)
+data/raw/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.crai
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.tbi
+*.csi
+
+# Archivos temporales y cachés
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.log
+
+# Resultados intermedios grandes
+results/alignment/
+results/qc/
+results/variants/
+results/gemma/*.txt
+!results/gemma/README.md
+
+# Mantener versionadas las figuras y tablas finales de results/figures y results/tables.
+
+# Datos originales y archivos grandes
+data/
+*.gz
+*.fastq
+*.fastq.gz
+
+# Archivos temporales
+.snakemake/
+logs/
+output/
+
+# Resultados intermedios del análisis
+results/annotation/
+results/fastp/
+results/gemma/
+results/gwas/
+results/population/
+results/report/
+results/final_file_inventory.txt
+
+# Flujo anterior, no utilizado en el GWAS final
+Snakefile
+config/
+
+# Scripts de flujos anteriores
+scripts/bonferroni.py
+scripts/download_fastq.sh
+scripts/filter_variants.sh
+scripts/final_summary.py
+scripts/gwas_report.py
+scripts/inspect_phenotypes.py
+scripts/match_samples.py
+scripts/plot_gwas.py
+scripts/prepare_covariates.py
+scripts/run_alignment.sh
+scripts/run_fastp.sh
+scripts/run_gwas.sh
+scripts/top_variants.py

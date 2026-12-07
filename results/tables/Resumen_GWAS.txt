@@ -1,0 +1,13 @@
+REPORTE RESUMIDO GWAS: YPDCAFEIN40
+Modelo: GEMMA LMM; covariables: intercepto + PC1-PC5; matriz de parentesco.
+Variantes analizadas: 82869
+Variantes FDR < 0.05: 3
+Variantes Bonferroni significativas: 1
+Lambda GC Wald reportado durante el análisis: aproximadamente 1.03.
+
+Candidatos anotados:
+- rs69704 (IRA2): beta=0.09921811, p=1.003267e-07, FDR=0.0083139733023, Bonferroni=True
+- rs50544 (GAA1): beta=0.06438512, p=9.314505e-07, FDR=0.033398610201000004, Bonferroni=False
+- rs2043 (TOD6): beta=-0.110807, p=1.209087e-06, FDR=0.033398610201000004, Bonferroni=False
+
+Precauciones: asociación estadística no demuestra causalidad. Los alelos 1/2 no se han traducido a nucleótidos; no se asigna efecto sinónimo/no sinónimo ni cambio de aminoácido.
